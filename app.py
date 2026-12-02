@@ -114,7 +114,7 @@ col_kiri, col_kanan = st.columns([7, 5], gap="large")
 with col_kiri:
     # --- 1. Data Akademik Sebelumnya & Target ---
     st.subheader("Data Akademik")
-    st.caption("Isi 0 untuk IPK lama dan SKS lama jika kamu masih semester 1.")
+    st.caption("Isi 0 untuk IPK lama dan SKS lama jika kamu masih semester 1, jika semester genap isi ipk dengan IPS semester sebelumnya.")
 
     c1, c2, c3 = st.columns(3)
     with c1:
