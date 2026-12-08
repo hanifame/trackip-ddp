@@ -41,8 +41,8 @@ A = 4.00, A- = 3.75, B+ = 3.50, B = 3.00, B- = 2.75, C+ = 2.50, C = 2.00, C- = 0
 ## Pembagian Tugas
 | Nama | Peran | Kontribusi |
 |------|-------|------------|
-| Hanif | Pengembang Antarmuka dan Deploy | app.py, tampilan Streamlit, deploy |
-| Fahri | Analis dan Perancang | Rancangan, fungsi validasi |
-| Zulfaa | Pengembang Logika | Class Matakuliah, fungsi perhitungan IP, IPK, dan target |
-| Juniatun | Penguji dan Dokumentasi | Kasus uji, README, slide, fungsi tentukan_predikat_ip |
+| Hanif Al Ghifari| Pengembang Antarmuka dan Deploy | app.py, tampilan Streamlit, deploy |
+| Fahri Akbar| Analis dan Perancang | Rancangan, fungsi validasi |
+| Zulfaa Zauzaa| Pengembang Logika | Class Matakuliah, fungsi perhitungan IP, IPK, dan target |
+| Juniatun Tanjung | Penguji dan Dokumentasi | Kasus uji, README, slide, fungsi tentukan_predikat_ip |
 
