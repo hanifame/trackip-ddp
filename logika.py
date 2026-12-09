@@ -33,7 +33,7 @@ def validasi_input(nama, sks, nilai_huruf):
     if sks != int(sks) or sks < 1 or sks > 6:
         return False, "SKS harus bilangan bulat 1-6"
     if nilai_huruf not in BOBOT_NILAI:
-        return False, "Nilai huruf tidak valis"
+        return False, "Nilai huruf tidak valid"
     return True, "OK"
 
 
