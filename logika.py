@@ -95,7 +95,7 @@ def nilai_minimal_target(ipk_lama, sks_lama, sks_baru, target_ipk):
 
 # ============ FUNGSI: PENGUJI (Juniatun) ============
 def tentukan_predikat_ip(ip):
-    # Sesuaikan batas predikat dengan aturan akademik STT-NF
+    # Menyesuaikan batas predikat dengan aturan akademik STT-NF
     if ip >= 3.51:
         return "Sangat Memuaskan"
     if ip >= 3.00:
